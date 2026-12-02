@@ -1,0 +1,18 @@
+{
+  "name": "npyscreen",
+  "version": "1.0.0",
+  "title": "مكتبة npyscreen للغة APL",
+  "description": "واجهات طرفية بالنوافذ. كلمات عربية للغة APL تلف حزمة npyscreen.",
+  "entry": "npyscreen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "npyscreen"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "npyscreen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-npyscreen"
+}
