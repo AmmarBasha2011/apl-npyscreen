@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة npyscreen للغة APL
 
 واجهات طرفية بالنوافذ. كلمات عربية للغة APL تلف حزمة Python الحقيقية `npyscreen`.
